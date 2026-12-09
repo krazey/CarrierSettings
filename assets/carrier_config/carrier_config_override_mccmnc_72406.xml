@@ -1,0 +1,9 @@
+<?xml version="1.0" encoding="utf-8"?>
+<!-- SPDX-License-Identifier: Apache-2.0 -->
+<!-- Vivo BR: the network answers SMS over IMS with 500; fall back to CS like TIM BR. -->
+<carrier_config>
+    <int-array name="imssms.sms_fallback_error_codes_int_array" num="2">
+        <item value="500" />
+        <item value="501" />
+    </int-array>
+</carrier_config>
